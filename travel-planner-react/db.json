@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "password123"
+    },
+    {
+      "name": "ganesh",
+      "email": "ganesh@gmail.com",
+      "password": "ganesh123",
+      "id": 2
+    }
+  ],
+  "trips": [
+    {
+      "id": 1,
+      "userId": 1,
+      "destination": "Paris, France",
+      "startDate": "2025-11-15",
+      "endDate": "2025-11-22",
+      "notes": "Visit Eiffel Tower, Louvre Museum",
+      "activities": [
+        "Eiffel Tower",
+        "Louvre Museum",
+        "Seine River Cruise"
+      ],
+      "accommodation": "Hotel de Paris",
+      "collaborators": [
+        "jane@example.com"
+      ],
+      "coverImage": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800"
+    },
+    {
+      "userId": 2,
+      "destination": "paris",
+      "startDate": "2025-10-26",
+      "endDate": "2025-10-31",
+      "notes": "",
+      "activities": [
+        "eiffel tower",
+        "famous park"
+      ],
+      "accommodation": "hotel",
+      "coverImage": "",
+      "collaborators": [],
+      "id": 2
+    }
+  ],
+  "checklists": [
+    {
+      "id": 1,
+      "tripId": 1,
+      "items": [
+        {
+          "id": 1,
+          "text": "Book flight tickets",
+          "completed": true
+        },
+        {
+          "id": 2,
+          "text": "Pack clothes",
+          "completed": false
+        },
+        {
+          "id": 3,
+          "text": "Get travel insurance",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "tripId": 2,
+      "items": [],
+      "id": 2
+    }
+  ]
+}
